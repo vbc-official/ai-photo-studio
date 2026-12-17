@@ -36,7 +36,7 @@ Không kích hoạt nếu người dùng chỉ muốn chỉnh sửa code website
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
 
-Nếu người dùng chưa cung cấp đủ thông tin, chỉ hỏi tối đa **2–3 câu ngắn** hoặc áp dụng ngay **Smart Defaults** bên dưới và ghi rõ giả định:
+Nếu người dùng chưa cung cấp đủ thông tin, chỉ hỏi tối đa **2-3 câu ngắn** hoặc áp dụng ngay **Smart Defaults** bên dưới và ghi rõ giả định:
 
 | Tham số | Câu hỏi khai thác | Smart Default (Nếu bỏ trống) |
 | :--- | :--- | :--- |
@@ -51,12 +51,12 @@ Nếu người dùng chưa cung cấp đủ thông tin, chỉ hỏi tối đa **
 1. **Phân tích sản phẩm & vật liệu bề mặt**
    - Xác định đặc tính phản xạ ánh sáng (chai thủy tinh cần *rim light* + *gradient fill*; vải/lụa cần *softbox* tản sáng rộng để giữ vân sợi; đồ điện tử cần *rim light* sắc nét).
    - Chốt bảng màu thương hiệu (Primary HEX, Accent HEX, Background Tone) để mọi ảnh trong bộ đồng nhất.
-2. **Lập Batch Shot List (Danh sách 5–7 góc chụp chuẩn TMĐT)**
-   - **Shot 1 — Hero Packshot (`1:1` 1000x1000):** Ảnh bìa chính diện, sản phẩm chiếm 65–75% khung hình, nền sạch, chừa vùng an toàn cho badge sàn.
-   - **Shot 2 — Lifestyle In-Use (`3:4` hoặc `4:5`):** Sản phẩm trong bối cảnh sử dụng thực tế phù hợp tệp khách hàng Việt Nam.
-   - **Shot 3 — Flat-Lay / Composition (`1:1`):** Sắp đặt từ trên xuống cùng phụ kiện/nguyên liệu cấu thành để tăng cảm nhận giá trị.
-   - **Shot 4 — Detail & Texture Macro (`1:1`):** Cận cảnh chất liệu, tem nhãn, đường may hoặc kết cấu sản phẩm.
-   - **Shot 5 — Ad Creative (`9:16` 1080x1920):** Bố cục dọc cho TikTok/Reels Ads với vùng trống 25% phía trên cho headline và 20% phía dưới tránh UI nút bấm.
+2. **Lập Batch Shot List (Danh sách 5-7 góc chụp chuẩn TMĐT)**
+   - **Shot 1 - Hero Packshot (`1:1` 1000x1000):** Ảnh bìa chính diện, sản phẩm chiếm 65-75% khung hình, nền sạch, chừa vùng an toàn cho badge sàn.
+   - **Shot 2 - Lifestyle In-Use (`3:4` hoặc `4:5`):** Sản phẩm trong bối cảnh sử dụng thực tế phù hợp tệp khách hàng Việt Nam.
+   - **Shot 3 - Flat-Lay / Composition (`1:1`):** Sắp đặt từ trên xuống cùng phụ kiện/nguyên liệu cấu thành để tăng cảm nhận giá trị.
+   - **Shot 4 - Detail & Texture Macro (`1:1`):** Cận cảnh chất liệu, tem nhãn, đường may hoặc kết cấu sản phẩm.
+   - **Shot 5 - Ad Creative (`9:16` 1080x1920):** Bố cục dọc cho TikTok/Reels Ads với vùng trống 25% phía trên cho headline và 20% phía dưới tránh UI nút bấm.
 3. **Thiết kế Setup Ánh sáng & Prompt AI**
    - Chọn cấu hình ánh sáng cụ thể: *Key Light* (45° softbox), *Fill Light* (tấm hắt sáng/bouncing card), *Rim/Back Light* (tách viền khỏi nền), và *Surface/Prop* (đá travertine, gỗ sồi, vải linen, bục acrylic).
    - Viết prompt tiếng Anh chuẩn kỹ thuật nhiếp ảnh (Subject + Material + Camera/Lens 50mm/85mm + Lighting + Color Palette + Framing) kèm **Negative Prompt** loại bỏ chữ lỗi, méo logo, thừa ngón tay, bóng đổ gắt.
@@ -71,7 +71,7 @@ Nếu người dùng chưa cung cấp đủ thông tin, chỉ hỏi tối đa **
 
 | Hạng mục | Thông số khuyến nghị | Ghi chú áp dụng |
 | :--- | :--- | :--- |
-| **Shopee / Lazada Ảnh bìa** | `1:1` (`1000x1000px`, tối thiểu `800x800px`) | Sản phẩm chiếm 65–75% khung, chừa biên an toàn cho khung khuyến mãi |
+| **Shopee / Lazada Ảnh bìa** | `1:1` (`1000x1000px`, tối thiểu `800x800px`) | Sản phẩm chiếm 65-75% khung, chừa biên an toàn cho khung khuyến mãi |
 | **Lookbook / Ảnh mô tả** | `3:4` (`900x1200px`) hoặc `4:5` | Phù hợp ảnh lifestyle cầm tay, người mẫu mặc thử |
 | **TikTok Shop / Reels Ads** | `9:16` (`1080x1920px`) | Chừa 25% trên cho Hook Text và 20% đáy cho nút Mua hàng |
 | **Softbox + Fill Light** | Key 45° + Tấm hắt sáng đối diện | Giảm bóng gắt trên bao bì giấy, vải, mỹ phẩm |
@@ -99,6 +99,6 @@ Trước khi gửi kết quả cho người dùng, tự kiểm tra toàn bộ c�
 - [ ] **Sẵn sàng dùng ngay:** Đã tham chiếu mẫu chuẩn tại [references/templates.md](./references/templates.md) để đảm bảo prompt và bảng shot list có thể copy-paste thực thi ngay.
 
 ### Mẹo Giữ Đồng Nhất Màu Thương Hiệu (Brand Color Consistency)
-- Luôn khóa 1 mã màu nền (`#FAF8F5` hoặc mã HEX riêng của shop) và 1 loại bề mặt vật liệu (đá travertine, gỗ sồi hoặc vải linen) cho toàn bộ 5–7 ảnh trong cùng sản phẩm.
+- Luôn khóa 1 mã màu nền (`#FAF8F5` hoặc mã HEX riêng của shop) và 1 loại bề mặt vật liệu (đá travertine, gỗ sồi hoặc vải linen) cho toàn bộ 5-7 ảnh trong cùng sản phẩm.
 - Khi gen AI hàng loạt, giữ nguyên cụm mô tả ánh sáng và ống kính (`85mm lens, softbox key light at 45 degrees`) giữa các prompt để ảnh lên gian hàng Shopee/Lazada đồng bộ như chụp cùng một buổi studio.
 

@@ -1,4 +1,4 @@
-# AI Photo Studio — Templates & Worked Example
+# AI Photo Studio - Templates & Worked Example
 
 ## 1. Template Bảng Batch Shot List Chuẩn TMĐT
 
@@ -14,12 +14,12 @@
 
 ## 2. Template Prompt AI Copy-Ready (Packshot + Lifestyle + Negative Prompt)
 
-### Template A — Studio Hero Packshot (`1:1`)
+### Template A - Studio Hero Packshot (`1:1`)
 ```text
 Commercial studio product photography of [PRODUCT_DESCRIPTION], centered on a [SURFACE_MATERIAL] pedestal, [BRAND_COLOR_HEX] minimalist backdrop, softbox key light at 45 degrees, crisp rim light separating product edges from background, subtle natural contact shadow, shot on 85mm lens, f/5.6, ultra-sharp label details, 8k photorealistic advertising style --ar 1:1
 ```
 
-### Template B — Lifestyle In-Use (`3:4` / `9:16`)
+### Template B - Lifestyle In-Use (`3:4` / `9:16`)
 ```text
 Editorial lifestyle photography of [PRODUCT_DESCRIPTION] in a [VIETNAMESE_CONTEXT_SETTING], warm morning window sunlight casting soft organic shadows, complementary props [PROPS_LIST], shallow depth of field, shot on 50mm f/2.0, authentic skin/material texture, cohesive [BRAND_COLOR_HEX] color grading, clean upper-third negative space for headline text --ar 3:4
 ```
@@ -29,15 +29,15 @@ Editorial lifestyle photography of [PRODUCT_DESCRIPTION] in a [VIETNAMESE_CONTEX
 distorted logo, garbled text, misspelled label, extra fingers, deformed hands, harsh specular glare, plastic cheap reflection, cluttered background, watermark, low resolution, oversaturated, CGI look, floating object without shadow
 ```
 
-### Template C — TikTok/Reels Ad Creative (`9:16`)
+### Template C - TikTok/Reels Ad Creative (`9:16`)
 ```text
 High-converting vertical e-commerce ad visual of [PRODUCT_DESCRIPTION] positioned in the lower-middle third, clean negative space in the top 25 percent for bold Vietnamese headline overlay, [BRAND_COLOR_HEX] studio gradient backdrop, dynamic softbox lighting with crisp rim highlight, subtle floating droplets or natural texture props, shot on 50mm f/2.8, sharp product focus, commercial advertising photography --ar 9:16
 ```
 
 ### Checklist Vùng An Toàn Overlay (Safe Zone Map)
-- **Top 0–15%:** Để trống hoặc đặt badge nhỏ góc trái (`CHÍNH HÃNG` / `FREESHIP`).
-- **Top 15–30% (cho ảnh `9:16`):** Đặt Headline chính tối đa 6 từ, cỡ chữ lớn, độ tương phản ≥ 4.5:1.
-- **Center 30–75%:** Khu vực trưng bày sản phẩm chính, tuyệt đối không để chữ đè lên tem nhãn.
+- **Top 0-15%:** Để trống hoặc đặt badge nhỏ góc trái (`CHÍNH HÃNG` / `FREESHIP`).
+- **Top 15-30% (cho ảnh `9:16`):** Đặt Headline chính tối đa 6 từ, cỡ chữ lớn, độ tương phản ≥ 4.5:1.
+- **Center 30-75%:** Khu vực trưng bày sản phẩm chính, tuyệt đối không để chữ đè lên tem nhãn.
 - **Bottom 20%:** Giữ sạch hoàn toàn trên Shopee/TikTok Shop để không bị che bởi thanh giá, tag Flash Sale và nút Giỏ hàng.
 
 ## 3. Worked Vietnamese Example: Serum Vitamin C "Lumina Glow" (Shopee & TikTok Shop)
@@ -59,5 +59,5 @@ High-converting vertical e-commerce ad visual of [PRODUCT_DESCRIPTION] positione
 ### Checklist Tùy Biến Nhanh Khi Thay Sản Phẩm
 1. Thay `[PRODUCT_DESCRIPTION]` bằng tên + chất liệu + màu sắc chính xác của sản phẩm.
 2. Thay `[BRAND_COLOR_HEX]` bằng mã màu thương hiệu để nền và ánh sáng ven đồng nhất.
-3. Chạy thử 2–4 biến thể ở tỷ lệ `1:1` trước, chọn góc ưng ý nhất rồi mới mở rộng sang `3:4` và `9:16`.
+3. Chạy thử 2-4 biến thể ở tỷ lệ `1:1` trước, chọn góc ưng ý nhất rồi mới mở rộng sang `3:4` và `9:16`.
 4. Kiểm tra chữ/nhãn mác ở độ phóng đại 100%; nếu AI làm méo chữ, dùng ảnh nền AI ghép lại ảnh sản phẩm gốc chụp rõ nét.

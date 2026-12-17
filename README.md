@@ -1,6 +1,6 @@
-# AI Photo Studio (`AI-06`)
+# AI Photo Studio
 
-> **Tạo ảnh sản phẩm và ảnh quảng cáo.** — Dành cho **Chủ shop** | Phân nhóm: **Ưu tiên #1 (AI Photo Studio)** | Danh mục: `Trending, Popular, Design, E-commerce`
+> **Tạo ảnh sản phẩm và ảnh quảng cáo.** - Dành cho **Chủ shop** | Phân nhóm: **Ưu tiên #1 (AI Photo Studio)** | Danh mục: `Trending, Popular, Design, E-commerce`
 
 Tạo ảnh sản phẩm và ảnh quảng cáo.
 
@@ -15,16 +15,12 @@ Tạo ảnh sản phẩm và ảnh quảng cáo.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Phân tích sản phẩm & vật liệu bề mặt**
-2. **Lập Batch Shot List (Danh sách 5–7 góc chụp chuẩn TMĐT)**
-3. **Thiết kế Setup Ánh sáng & Prompt AI**
-4. **Quy hoạch E-commerce Conversion Overlays**
-5. **Xuất Prompt & Hướng dẫn hậu kỳ nhanh**
+1. Bảng Thông số Kỹ thuật Ánh sáng & Tỷ lệ Sàn TMĐT
 
 ## Tài liệu bên trong
 
-- [skills/ai-photo-studio/SKILL.md](./skills/ai-photo-studio/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-photo-studio/references/templates.md](./skills/ai-photo-studio/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-photo-studio/SKILL.md](./skills/ai-photo-studio/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-photo-studio/references/templates.md](./skills/ai-photo-studio/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-photo-studio/` vào thư mục skills tương ứng 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
