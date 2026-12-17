@@ -1,0 +1,18 @@
+{
+  "name": "ai-photo-studio",
+  "displayName": "AI Photo Studio (AI-06) — Tạo ảnh sản phẩm và ảnh quảng cáo",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-photo-studio",
+  "homepage": "https://github.com/vbc-official/ai-photo-studio",
+  "description": "Tạo ảnh sản phẩm và ảnh quảng cáo. Dành cho Chủ shop.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Muốn tạo ảnh sản phẩm mới hoặc thay nền ảnh chụp điện thoại thành ảnh studio/lifestyle chuyên nghiệp",
+    "Cần bộ ảnh bán hàng đa góc (packshot, flat-lay, in-use, before/after) cho gian hàng Shopee, Lazada, TikTok Shop hoặc Facebook/Instagram Ads",
+    "Yêu cầu prompt tạo ảnh AI (Midjourney, Flux, Gemini Image/Nano Banana, Seedream) giữ đúng màu sắc, chất liệu và nhận diện thương hiệu"
+  ]
+}
