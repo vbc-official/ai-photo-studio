@@ -1,6 +1,6 @@
 {
   "name": "ai-photo-studio",
-  "displayName": "AI Photo Studio - Tạo ảnh sản phẩm và ảnh quảng cáo",
+  "displayName": "AI Photo Studio - Create studio product photos and ad creatives | Tạo ảnh sản phẩm và ảnh quảng cáo",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-photo-studio",
   "homepage": "https://github.com/vbc-official/ai-photo-studio",
-  "description": "Tạo ảnh sản phẩm và ảnh quảng cáo. Dành cho Chủ shop.",
+  "description": "Create studio product photos and ad creatives. Tạo ảnh sản phẩm và ảnh quảng cáo. Target: Online Sellers / Chủ shop.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Muốn tạo ảnh sản phẩm mới hoặc thay nền ảnh chụp điện thoại thành ảnh studio/lifestyle chuyên nghiệp",

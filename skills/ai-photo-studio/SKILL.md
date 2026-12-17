@@ -22,6 +22,8 @@ metadata:
 
 # AI Photo Studio
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Biến mô tả sản phẩm thô thành bộ **hướng dẫn chụp/tạo ảnh sản phẩm chuẩn studio**, gồm prompt AI chi tiết, thiết lập ánh sáng, tỷ lệ khung hình theo sàn TMĐT Việt Nam (Shopee, Lazada, TikTok Shop) và bố cục chèn thông điệp chuyển đổi cao.
 
 ## Khi nào kích hoạt (When to Use)
