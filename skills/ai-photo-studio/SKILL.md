@@ -1,23 +1,7 @@
 ---
 name: ai-photo-studio
 description: >-
-  Produces studio-grade e-commerce product photography briefs, AI image-generation
-  prompts, lighting setups, aspect-ratio specs, and conversion overlay layouts for
-  online sellers. Activate when the user asks to create product photos, ad creatives,
-  packshots, lifestyle shots, or Shopee/Lazada/TikTok Shop visuals ("tạo ảnh sản phẩm",
-  "chụp ảnh quảng cáo", "tạo prompt ảnh studio", "ảnh bìa Shopee").
-metadata:
-  code: AI-06
-  title: "AI Photo Studio"
-  group: "Tiềm năng"
-  priority: 1
-  target_users: "Chủ shop"
-  menu_categories:
-    - "Trending"
-    - "Popular"
-    - "Design"
-    - "E-commerce"
-  version: "1.0.0"
+  Use when applying AI Photo Studio: Produces studio-grade e-commerce product photography briefs, AI image-generation
 ---
 
 # AI Photo Studio
