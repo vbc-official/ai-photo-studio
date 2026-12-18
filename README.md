@@ -51,6 +51,14 @@ Copy `skills/ai-photo-studio/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Cần bộ ảnh bán hàng đa góc (packshot, flat-lay, in-use, before/after) cho gian hàng Shopee, Lazada, TikTok Shop hoặc Facebook/Instagram Ads"*
 - *"Yêu cầu prompt tạo ảnh AI (Midjourney, Flux, Gemini Image/Nano Banana, Seedream) giữ đúng màu sắc, chất liệu và nhận diện thương hiệu"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Create studio product photos and ad creatives
+- **Target Audience:** Online Sellers
+- **Operating Manual:** See [skills/ai-photo-studio/SKILL.md](./skills/ai-photo-studio/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-photo-studio to create studio product photos and ad creatives."*
+
 ---
 
 ## License / Giấy phép

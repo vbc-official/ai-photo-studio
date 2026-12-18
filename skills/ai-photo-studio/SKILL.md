@@ -1,7 +1,7 @@
 ---
 name: ai-photo-studio
 description: >-
-  Use when applying AI Photo Studio: Produces studio-grade e-commerce product photography briefs, AI image-generation
+  Use when you need to create studio product photos and ad creatives | Kích hoạt khi cần tạo ảnh sản phẩm và ảnh quảng cáo.
 ---
 
 # AI Photo Studio
